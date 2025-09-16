@@ -1,0 +1,14 @@
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\bin\Debug\net8.0\multiplos_8.exe
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\bin\Debug\net8.0\multiplos_8.deps.json
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\bin\Debug\net8.0\multiplos_8.runtimeconfig.json
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\bin\Debug\net8.0\multiplos_8.dll
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\bin\Debug\net8.0\multiplos_8.pdb
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\obj\Debug\net8.0\multiplos_8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\obj\Debug\net8.0\multiplos_8.AssemblyInfoInputs.cache
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\obj\Debug\net8.0\multiplos_8.AssemblyInfo.cs
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\obj\Debug\net8.0\multiplos_8.csproj.CoreCompileInputs.cache
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\obj\Debug\net8.0\multiplos_8.dll
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\obj\Debug\net8.0\refint\multiplos_8.dll
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\obj\Debug\net8.0\multiplos_8.pdb
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\obj\Debug\net8.0\multiplos_8.genruntimeconfig.cache
+C:\Users\Diseño 2\Desktop\CSharp_luis\multiplos_8\obj\Debug\net8.0\ref\multiplos_8.dll
